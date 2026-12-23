@@ -1,0 +1,23 @@
+# SPDT 1993
+# source: https://doi.org/10.1145/174266; https://dblp.org/rec/conf/pdd/Netzer93.html; https://dblp.org/rec/conf/pdd/KimelmanZ93.html; https://dblp.org/rec/conf/pdd/TomlinsonG93.html; https://dblp.org/rec/conf/pdd/HurfinPR93.html; https://dblp.org/rec/conf/pdd/Valot93.html; https://dblp.org/rec/conf/pdd/RoverW93.html; https://dblp.org/rec/conf/pdd/Pancake93.html; https://dblp.org/rec/conf/pdd/Kunz93.html; https://dblp.org/rec/conf/pdd/CunyFHKLSS93.html; https://dblp.org/rec/conf/pdd/MayB93.html; https://dblp.org/rec/conf/pdd/JunK93.html; https://dblp.org/rec/conf/pdd/Damodaran-KamalF93.html; https://dblp.org/rec/conf/pdd/Mellor-Crummey93.html; https://dblp.org/rec/conf/pdd/CrovellaL93.html; https://dblp.org/rec/conf/pdd/TimmermanGL93.html; https://dblp.org/rec/conf/pdd/BrewerW93.html; https://dblp.org/rec/conf/pdd/PancakeN93.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller} [organizer]; Charles E. McDowell {Charles E. McDowell Dblpmxcharlesmmcdowell} [organizer]
+@session Papers | 
+Optimal tracing and replay for debugging shared-memory parallel programs | Robert H. B. Netzer {Robert H. B. Netzer Dblpabxbaja}
+On-the-fly topological sort---a basis for interactive debugging and live visualization of parallel programs | Doug Kimelman {Doug Kimelman Dblpjcxgfbe}; Dror Zernik {Dror Zernik Dblphjxe}
+Detecting relational global predicates in distributed systems | Alexander I. Tomlinson {Alexander I. Tomlinson Dblpbhxffhd}; Vijay K. Garg {Vijay K. Garg Dblpgxvijaykgarg}
+Detecting atomic sequences of predicates in distributed computations | Michel Hurfin {Michel Hurfin Dblpfdxcjda}; Noël Plouzeau {Noël Plouzeau Dblphexfdai}; Michel Raynal {Michel Raynal Dblprxmichelraynal}
+Characterizing the accuracy of distributed timestamps | Celine Valot {Celine Valot Dblpgdxdbaa}
+Multiple-domain analysis methods | Diane T. Rover {Diane T. Rover Dblpjaxdjii}; Abdul Waheed {Abdul Waheed Dblpbhxbecd}
+Customizable portrayals of program structure | Cherri M. Pancake {Cherri M. Pancake Dblpcfxccdf}
+Process clustering for distributed debugging | Thomas Kunz {Thomas Kunz Dblpkxthomaskunz}
+The Ariadne debugger: scalable application of event-based abstraction | Janice E. Cuny {Janice E. Cuny Dblpfexgfj}; George Forman {George Forman Dblphjxbicb}; Alfred Hough {Alfred Hough Dblpacxbbfh}; Joydip Kundu {Joydip Kundu Dblpdjxdfia}; Calvin Lin {Calvin Lin Dblpgfxbacg}; Lawrence Snyder {Lawrence Snyder Dblpdgjxidfiyb}; David W. Stemple {David W. Stemple Dblpsxdavidwstemple}
+Panorama: a portable, extensible parallel debugger | John May {John May Dblpbfxcegb}; Francine Berman {Francine Berman Dblpbxfberman}
+On-the-fly detection of access anomalies in nested parallel loops | Yong-Kee Jun {Yong-Kee Jun Dblphcxfbb}; Kern Koh {Kern Koh Dblpjexgigi}
+Nondeterminancy: testing and debugging in message passing parallel programs | Suresh K. Damodaran-Kamal {Suresh K. Damodaran-Kamal Dblpagxgaaj}; Joan M. Francioni {Joan M. Francioni Dblpfxjoanmfrancioni}
+Compile-time support for efficient data race detection in shared-memory parallel programs | John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}
+Performance debugging using parallel performance predicates | Mark Crovella {Mark Crovella Dblpcxmarkcrovella}; Thomas J. LeBlanc {Thomas J. LeBlanc Dblphhxcedc}
+High level tools for the debugging of real-time multiprocessor systems | M. Timmerman {M. Timmerman Dblpcdxchgc}; Frank Gielen {Frank Gielen Dblpihxcbbc}; Patrick Lambrix {Patrick Lambrix Dblplxpatricklambrix}
+Developing parallel applications using high-performance simulation | Eric A. Brewer {Eric A. Brewer Dblpbxericabrewer}; William E. Weihl {William E. Weihl Dblpbgxgcdh}
+A bibliography of parallel debuggers, 1993 edition | Cherri M. Pancake {Cherri M. Pancake Dblpcfxccdf}; Robert H. B. Netzer {Robert H. B. Netzer Dblpabxbaja}

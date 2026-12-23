@@ -1,0 +1,7 @@
+# One row per edition of SPDT (PDD). Read by tools/import_items.py. own_number 0 = not known.
+n	year	own_number	host	dates	place	web
+1	1988	0		May 5-6, 1988	Madison, WI, USA	https://doi.org/10.1145/68210
+2	1991	0		May 20-21, 1991	Santa Cruz, CA, USA	https://doi.org/10.1145/122759
+3	1993	0		May 17-18, 1993	San Diego, CA, USA	https://doi.org/10.1145/174266
+4	1996	0	sigmetrics	May 1996	Philadelphia, PA, USA	https://doi.org/10.1145/238020
+5	1998	0		August 1998	Welches, OR, USA	https://doi.org/10.1145/281035
