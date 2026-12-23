@@ -1,0 +1,24 @@
+# SPDT 1991
+# source: https://doi.org/10.1145/122759; https://dblp.org/rec/conf/pdd/MalonyR91.html; https://dblp.org/rec/conf/pdd/ChoiS91.html; https://dblp.org/rec/conf/pdd/Griswold91.html; https://dblp.org/rec/conf/pdd/ZernikR91.html; https://dblp.org/rec/conf/pdd/KilpatrickS91.html; https://dblp.org/rec/conf/pdd/FrancioniAJ91.html; https://dblp.org/rec/conf/pdd/HelmboldM91.html; https://dblp.org/rec/conf/pdd/DinningS91.html; https://dblp.org/rec/conf/pdd/MasticolaR91.html; https://dblp.org/rec/conf/pdd/PineoS91.html; https://dblp.org/rec/conf/pdd/TolmachA91.html; https://dblp.org/rec/conf/pdd/Cohn91.html; https://dblp.org/rec/conf/pdd/GoldbergGLS91.html; https://dblp.org/rec/conf/pdd/Spezialetti91.html; https://dblp.org/rec/conf/pdd/CooperM91.html; https://dblp.org/rec/conf/pdd/Gorlick91.html; https://dblp.org/rec/conf/pdd/Bruegge91.html; https://dblp.org/rec/conf/pdd/BaconG91.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller} [organizer]; Charles E. McDowell {Charles E. McDowell Dblpmxcharlesmmcdowell} [organizer]
+@session Papers | 
+Models for performance perturbation analysis | Allen D. Malony {Allen D. Malony Dblpdfxehgb}; Daniel A. Reed {Daniel A. Reed Dblpihxcbab}
+Balancing runtime and replay costs in a trace-and-replay system | Jong-Deok Choi {Jong-Deok Choi Dblpihxbefj}; Janice M. Stone {Janice M. Stone Dblpebxdagd}
+Core algorithms for autonomous monitoring of distributed systems | Victor Jon Griswold {Victor Jon Griswold Dblpadxeefc}
+Animating work and time for debugging parallel programs foundation and experience | Dror Zernik {Dror Zernik Dblphjxe}; Larry Rudolph {Larry Rudolph Dblpfgxdhei}
+ChaosMON—application-specific monitoring and display of performance information for parallel and distributed systems | Carol Kilpatrick {Carol Kilpatrick Dblpcbxddff}; Karsten Schwan {Karsten Schwan Dblpsxkarstenschwan}
+Debugging parallel programs using sound | Joan M. Francioni {Joan M. Francioni Dblpfxjoanmfrancioni}; Larry Albright {Larry Albright Dblpcixgdcf}; Jay Alan Jackson {Jay Alan Jackson Dblpedxbfib}
+Computing reachable states of parallel programs | David P. Helmbold {David P. Helmbold Dblpbaxbafi}; Charles E. McDowell {Charles E. McDowell Dblpmxcharlesmmcdowell}
+Detecting access anomalies in programs with critical sections | Anne Dinning {Anne Dinning Dblpggxfaah}; Edith Schonberg {Edith Schonberg Dblpcbxgbgb}
+A model of Ada programs for static deadlock detection in polynomial times | Stephen P. Masticola {Stephen P. Masticola Dblphexgdbi}; Barbara G. Ryder {Barbara G. Ryder Dblprxbarbaragryder}
+Debugging parallelized code using code liberation techniques | Patricia Prather Pineo {Patricia Prather Pineo Dblpcexbgcj}; Mary Lou Soffa {Mary Lou Soffa Dblpsxmarylousoffa}
+Debuggable concurrency extensions for standard ML | Andrew P. Tolmach {Andrew P. Tolmach Dblptxandrewptolmach}; Andrew W. Appel {Andrew W. Appel Dblpaxawappel}
+Source level debugging of automatically parallelized code | Robert Cohn {Robert Cohn Dblpcxrobertscohn}
+Restoring consistent global states of distributed computations | Arthur P. Goldberg {Arthur P. Goldberg Dblpfbxcjec}; Ajei S. Gopal {Ajei S. Gopal Dblpfgxfebc}; Andy Lowry {Andy Lowry Dblpehxchih}; Robert E. Strom {Robert E. Strom Dblpecxegba}
+An approach to reducing delays in recognizing distributed event occurrences | Madalene Spezialetti {Madalene Spezialetti Dblpfexchbc}
+Consistent detection of global predicates | Robert Cooper {Robert Cooper Dblpjfxfbah}; Keith Marzullo {Keith Marzullo Dblpmxkmarzullo}
+The flight recorder: an architectural aid for system monitoring | Michael M. Gorlick {Michael M. Gorlick Dblpgjxeiei}
+A portable platform for distributed event environments | Bernd Bruegge {Bernd Bruegge Dblpbxberndbrugge}
+Hardware-assisted replay of multiprocessor programs | David F. Bacon {David F. Bacon Dblpbxdavidfbacon}; Seth Copen Goldstein {Seth Copen Goldstein Dblpgxscgoldstein}

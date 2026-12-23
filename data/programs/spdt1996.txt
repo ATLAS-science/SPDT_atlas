@@ -1,0 +1,20 @@
+# SPDT 1996, held with SIGMETRICS 1996
+# source: https://doi.org/10.1145/238020; https://dblp.org/rec/conf/spdt/MeiraLP96.html; https://dblp.org/rec/conf/spdt/Hollingsworth96.html; https://dblp.org/rec/conf/spdt/ShendeCHKMW96.html; https://dblp.org/rec/conf/spdt/NetzerBD96.html; https://dblp.org/rec/conf/spdt/HicksB96.html; https://dblp.org/rec/conf/spdt/BrunieLR96.html; https://dblp.org/rec/conf/spdt/MartonosiCM96.html; https://dblp.org/rec/conf/spdt/MeierMPRR96.html; https://dblp.org/rec/conf/spdt/BuhrKS96.html; https://dblp.org/rec/conf/spdt/Schumann96.html; https://dblp.org/rec/conf/spdt/AbramsRM96.html; https://dblp.org/rec/conf/spdt/KranzlmullerGV96.html; https://dblp.org/rec/conf/spdt/LumettaC96.html; https://dblp.org/rec/conf/spdt/Hood96.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Joan M. Francioni {Joan M. Francioni Dblpfxjoanmfrancioni} [organizer]; Daniel A. Reed {Daniel A. Reed Dblpihxcbab} [organizer]
+@session Papers | 
+Waiting time analysis and performance visualization in Carnival | Wagner Meira Jr. {Wagner Meira Jr. Dblpmxwagnermeirajr}; Thomas J. LeBlanc {Thomas J. LeBlanc Dblphhxcedc}; Alexandros Poulos {Alexandros Poulos Dblpdbaxjfgh}
+An online computation of critical path profiling | Jeffrey K. Hollingsworth {Jeffrey K. Hollingsworth Dblphxjeffreykhollingsworth}
+Event and state-based debugging in TAU: a prototype | Sameer Shende {Sameer Shende Dblpfhxgedb}; Janice E. Cuny {Janice E. Cuny Dblpfexgfj}; Lars Hansen {Lars Hansen Dblpbjxbcjg}; Joydip Kundu {Joydip Kundu Dblpdjxdfia}; Stephen McLaughry {Stephen McLaughry Dblpdbaxjgea}; Odile Wolf {Odile Wolf Dblpdbaxjffj}
+Debugging race conditions in message-passing programs | Robert H. B. Netzer {Robert H. B. Netzer Dblpabxbaja}; Timothy W. Brennan {Timothy W. Brennan Dblpdbaxjfba}; Suresh K. Damodaran-Kamal {Suresh K. Damodaran-Kamal Dblpagxgaaj}
+Debugging heterogeneous applications with Pangaea | Leesa Hicks {Leesa Hicks Dblpdbaxjeaa}; Francine Berman {Francine Berman Dblpbxfberman}
+Execution analysis of DSM applications: a distributed and scalable approach | Lionel Brunie {Lionel Brunie Dblpcjxifh}; Laurent Lefèvre {Laurent Lefèvre Dblpadxebga}; Olivier Reymann {Olivier Reymann Dblpegxfead}
+The SHRIMP performance monitor: design and applications | Margaret Martonosi {Margaret Martonosi Dblpmxmargaretmartonosi}; Douglas W. Clark {Douglas W. Clark Dblpcxdouglaswclark}; Malena R. Mesarina {Malena R. Mesarina Dblpaaxbhfi}
+Experiences with building distributed debuggers | Michael S. Meier {Michael S. Meier Dblpdbaxjeii}; Kevan L. Miller {Kevan L. Miller Dblpjexfbgg}; Donald P. Pazel {Donald P. Pazel Dblpeixcdbc}; Josyula R. Rao {Josyula R. Rao Dblpgcxgbji}; James R. Russell {James R. Russell Dblpdfxcfee}
+KDB: a multi-threaded debugger for multi-threaded applications | Peter A. Buhr {Peter A. Buhr Dblpbxpeterabuhr}; Martin Karsten {Martin Karsten Dblphhxdhde}; Jun Shih {Jun Shih Dblpdbaxjgcb}
+Automatic performance prediction to support cross development of parallel programs | Matthias Schumann {Matthias Schumann Dblpccxbhdf}
+Two performance tool design issues and CHITRA's solutions | Marc Abrams {Marc Abrams Dblpjfxfbfc}; Randy L. Ribler {Randy L. Ribler Dblpihxehca}; Anup Mathur {Anup Mathur Dblpdgxfhif}
+Event graph visualization for debugging large applications | Dieter Kranzlmüller {Dieter Kranzlmüller Dblpkxdieterkranzlmuller}; Siegfried Grabner {Siegfried Grabner Dblphjxddgf}; Jens Volkert {Jens Volkert Dblpvxjensvolkert}
+The Mantis parallel debugger | Steven S. Lumetta {Steven S. Lumetta Dblplxstevenslumetta}; David E. Culler {David E. Culler Dblpcxdavideculler}
+The p2d2 project: building a portable distributed debugger | Robert Hood {Robert Hood Dblpaixgfdb}

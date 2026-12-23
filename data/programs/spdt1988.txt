@@ -1,0 +1,32 @@
+# SPDT 1988
+# source: https://doi.org/10.1145/68210; https://dblp.org/rec/conf/pdd/Elshoff88.html; https://dblp.org/rec/conf/pdd/Bates88.html; https://dblp.org/rec/conf/pdd/LinL88.html; https://dblp.org/rec/conf/pdd/Redell88.html; https://dblp.org/rec/conf/pdd/BlackGHTS88.html; https://dblp.org/rec/conf/pdd/Wittie88.html; https://dblp.org/rec/conf/pdd/TokudaKM88.html; https://dblp.org/rec/conf/pdd/AppelbeM88.html; https://dblp.org/rec/conf/pdd/EmrathP88.html; https://dblp.org/rec/conf/pdd/CallahanS88.html; https://dblp.org/rec/conf/pdd/FeldmanB88.html; https://dblp.org/rec/conf/pdd/PanL88.html; https://dblp.org/rec/conf/pdd/Forin88.html; https://dblp.org/rec/conf/pdd/MillerC88.html; https://dblp.org/rec/conf/pdd/AralG88.html; https://dblp.org/rec/conf/pdd/FowlerLM88.html; https://dblp.org/rec/conf/pdd/BrueggeG88.html; https://dblp.org/rec/conf/pdd/Fidge88.html; https://dblp.org/rec/conf/pdd/HoughC88.html; https://dblp.org/rec/conf/pdd/SochaBN88.html; https://dblp.org/rec/conf/pdd/RubinRZ88.html; https://dblp.org/rec/conf/pdd/Stone88.html; https://dblp.org/rec/conf/pdd/HseushK88.html; https://dblp.org/rec/conf/pdd/LichtensteinS88.html; https://dblp.org/rec/conf/pdd/CameronC88.html; https://dblp.org/rec/conf/pdd/GoldszmidtKY88.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Richard L. Wexelblat {Richard L. Wexelblat Dblpaixdica} [organizer]
+@session Papers | 
+A distributed debugger for Amoeba | I. J. P. Elshoff {I. J. P. Elshoff Dblpbexbgee}
+Debugging heterogeneous distributed systems using event-based models of behavior | Peter C. Bates {Peter C. Bates Dblpeixbceg}
+Event-based debugging of object/action programs | Chu-Chung Lin {Chu-Chung Lin Dblpcbxeeai}; Richard J. LeBlanc {Richard J. LeBlanc Dblplxrjleblanc}
+Experience with topaz telebugging | David D. Redell {David D. Redell Dblpadxibb}
+The mach exception handling facility | David L. Black {David L. Black Dblphgxbjggyb}; David B. Golub {David B. Golub Dblpggxgjhc}; Karl Hauth {Karl Hauth Dblpjixdagc}; Avadis Tevanian {Avadis Tevanian Dblpbfxeaij}; Richard Sanzi {Richard Sanzi Dblpjixhabi}
+Debugging distributed C programs by real time reply | Larry D. Wittie {Larry D. Wittie Dblpdhxbbbi}
+A real-time monitor for a distributed real-time operating system | Hideyuki Tokuda {Hideyuki Tokuda Dblpebxghj}; Makoto Kotera {Makoto Kotera Dblpfbxcehb}; Clifford W. Mercer {Clifford W. Mercer Dblpbfxcci}
+Integrating tools for debugging and developing multitasking programs | William F. Appelbe {William F. Appelbe Dblpdjxgiae}; Charles E. McDowell {Charles E. McDowell Dblpmxcharlesmmcdowell}
+Automatic detection of nondeterminacy in parallel programs | Perry A. Emrath {Perry A. Emrath Dblpecxdhci}; David A. Padua {David A. Padua Dblppxdavidapadua}
+Static analysis of low-level synchronization | David Callahan {David Callahan Dblpeaxcife}; Jaspal Subhlok {Jaspal Subhlok Dblpgfxbhij}
+IGOR: a system for program debugging via reversible execution | Stuart I. Feldman {Stuart I. Feldman Dblpfxstuartifeldman}; Channing B. Brown {Channing B. Brown Dblpbjxfefg}
+Supporting reverse execution for parallel programs | Douglas Z. Pan {Douglas Z. Pan Dblpadxgcgi}; Mark A. Linton {Mark A. Linton Dblpdgxcdjd}
+Debugging of heterogeneous parallel systems | Alessandro Forin {Alessandro Forin Dblphfxdaih}
+A mechanism for efficient debugging of parallel programs | Barton P. Miller {Barton P. Miller Dblpmxbartonpmiller}; Jong-Deok Choi {Jong-Deok Choi Dblpihxbefj}
+High-level debugging in parasight | Ziya Aral {Ziya Aral Dblpffxcbci}; Ilya Gertner {Ilya Gertner Dblpgfxgdjj}
+An integrated approach to parallel program debugging and performance analysis onlarge-scale multiprocessors | Robert J. Fowler {Robert J. Fowler Dblpicxdcea}; Thomas J. LeBlanc {Thomas J. LeBlanc Dblphhxcedc}; John M. Mellor-Crummey {John M. Mellor-Crummey Dblpmxjmmellorcrummey}
+A program debugger for a systolic array: design and implementation | Bernd Bruegge {Bernd Bruegge Dblpbxberndbrugge}; Thomas R. Gross {Thomas R. Gross Dblpgxthomasrgross}
+Partial orders for parallel debugging | Colin J. Fidge {Colin J. Fidge Dblpfxcolinjfidge}
+Initial experiences with a pattern-oriented parallel debugger | Alfred Hough {Alfred Hough Dblpacxbbfh}; Janice E. Cuny {Janice E. Cuny Dblpfexgfj}
+Voyeur: graphical views of parallel programs | David Socha {David Socha Dblpdaxcggj}; Mary L. Bailey {Mary L. Bailey Dblpbxmarylbailey}; David Notkin {David Notkin Dblpnxdavidnotkin}
+Debugging parallel programs in parallel | Robert V. Rubin {Robert V. Rubin Dblpdbxfgcc}; Larry Rudolph {Larry Rudolph Dblpfgxdhei}; Dror Zernik {Dror Zernik Dblphjxe}
+A graphical representation of concurrent processes | Janice M. Stone {Janice M. Stone Dblpebxdagd}
+Data path debugging: data-oriented debugging for a concurrent programming language | Wenwey Hseush {Wenwey Hseush Dblpfcxfjae}; Gail E. Kaiser {Gail E. Kaiser Dblpkxgailekaiser}
+Concurrent algorithmic debugging | Yossi Lichtenstein {Yossi Lichtenstein Dblpiixfgbe}; Ehud Shapiro {Ehud Shapiro Dblpsxehudyshapiro}
+The IC * system for debugging parallel programs via interactive monitoring and control | E. Jane Cameron {E. Jane Cameron Dblpdhxfcge}; David M. Cohen {David M. Cohen Dblphfxgifd}
+Interactive blackbox debugging for concurrent languages | Germán S. Goldszmidt {Germán S. Goldszmidt Dblpjfxcedc}; Shmuel Katz {Shmuel Katz Dblpkxshmuelkatz}; Shaula Yemini {Shaula Yemini Dblpebxfiif}
